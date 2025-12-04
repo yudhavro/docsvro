@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.zip
+.idea/
+.vscode/
+node_modules/
+vendor/
+.DS_Store?
+.env
+wp-config.php
